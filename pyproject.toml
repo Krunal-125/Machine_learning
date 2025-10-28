@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airbnb-pricing"
+version = "0.1.0"
+description = "Airbnb pricing analysis project."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "krunal" }]
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "scikit-learn>=1.2",
+    "scipy>=1.9",
+    "seaborn>=0.12",
+    "matplotlib>=3.6",
+]
+
+[project.scripts]
+airbnb-pricing = "airbnb_pricing.cli:main"
+
